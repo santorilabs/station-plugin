@@ -49,3 +49,7 @@ The remote account connection offers `get`, `list` and `mutate`. The CLI's MCP c
 - Privacy: https://station.site/privacy
 - Terms: https://station.site/terms
 
+
+## Listed on
+
+- [Station on Glama](https://glama.ai/mcp/connectors/io.github.santorilabs/station)
