@@ -39,11 +39,10 @@ An app that signs in to the hosted server gets 6 tools: `wait`, `send`, `get`, `
 - `.claude-plugin/`: Claude Code plugin and marketplace.
 - `.mcp.json`: server for Claude Code, Codex and Grok Build.
 - `.cursor-plugin/plugin.json`: Cursor plugin, with the server inline.
-- `.codex-plugin/plugin.json`: Codex plugin, also the source of the ChatGPT and Codex directory listing.
+- `.codex-plugin/plugin.json`: Codex plugin.
 - `.grok-plugin/plugin.json`: Grok Build plugin.
 - `gemini-extension.json`: Gemini CLI extension, with the server inline.
 - `VERSION`: the plugin version. `node scripts/version.mjs sync` writes it into every manifest, and `node scripts/version.mjs check` fails when one differs.
-- `scripts/openai-zip.mjs`: builds `dist/station-<version>-openai.zip` for the OpenAI plugin directory and checks it against OpenAI's package rules. It uploads nothing.
 
 ## Support
 
