@@ -51,3 +51,7 @@ An app that signs in to the hosted server gets 6 tools: `wait`, `send`, `get`, `
 - Privacy: https://station.site/privacy
 - Terms: https://station.site/terms
 
+
+## Listed on
+
+- [Station on Glama](https://glama.ai/mcp/connectors/io.github.santorilabs/station)
