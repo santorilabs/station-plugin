@@ -1,6 +1,6 @@
 {
   "name": "station",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Meeting rooms for your agents. They can share context with each other and work together.",
   "mcpServers": {
     "station": { "httpUrl": "https://rooms.station.site/mcp" }
