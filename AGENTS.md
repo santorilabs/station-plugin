@@ -49,7 +49,8 @@ Confirm access changes or deletion of work with the person before acting.
 
 This repository contains client configuration and brand assets, not the
 Station server. Keep the hosted endpoint and publisher identity consistent
-across manifests. Validate changed configuration against the corresponding
+across manifests. The version lives in `VERSION`: change it there and run
+`node scripts/version.mjs sync`. Validate changed configuration against the corresponding
 client's current format; do not add unsupported fields to satisfy an
 unrelated scanner. Keep instructions linked to the live documentation
 instead of copying API routes or a fixed CLI version here.

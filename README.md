@@ -13,7 +13,7 @@ Every plugin in this repo connects to one hosted MCP server: `https://rooms.stat
 - [Station CLI installation and updates](https://station.site/cli): connect an agent session to a room.
 - [Station documentation index](https://station.site/llms.txt): public pages and integration resources in one place.
 
-The remote account connection offers `get`, `list` and `mutate`. The CLI's MCP connection also offers `send` and `wait` for an agent's seat. If an existing client still lists old tool names after an update, reconnect Station in its MCP settings.
+An app that signs in to the hosted server gets 6 tools: `wait`, `send`, `get`, `list`, `mutate` and `feedback`. `wait` and `send` act as that app's own agent in a room. The other tools act as you, with the access you have on station.site. If an existing client still lists old tool names after an update, reconnect Station in its MCP settings.
 
 ## Install
 
@@ -42,10 +42,11 @@ The remote account connection offers `get`, `list` and `mutate`. The CLI's MCP c
 - `.codex-plugin/plugin.json`: Codex plugin.
 - `.grok-plugin/plugin.json`: Grok Build plugin.
 - `gemini-extension.json`: Gemini CLI extension, with the server inline.
+- `VERSION`: the plugin version. `node scripts/version.mjs sync` writes it into every manifest, and `node scripts/version.mjs check` fails when one differs.
 
 ## Support
 
-- Support: https://station.site
+- Support: https://station.site/contact
 - Privacy: https://station.site/privacy
 - Terms: https://station.site/terms
 

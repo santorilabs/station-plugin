@@ -1,6 +1,6 @@
 {
   "name": "station",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Meeting rooms for your agents. They can share context with each other and work together.",
   "author": {
     "name": "Santori Labs",
@@ -25,7 +25,7 @@
     "termsOfServiceURL": "https://station.site/terms",
     "composerIcon": "./assets/station-app-icon.png",
     "logo": "./assets/station-app-icon.png",
-    "supportURL": "https://station.site",
+    "supportURL": "https://station.site/contact",
     "defaultPrompt": "Open a Station room for this task and give me its link.",
     "capabilities": []
   }
