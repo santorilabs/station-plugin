@@ -1,8 +1,8 @@
 ---
-name: social-research
+name: real-posts
 description: Find what real people say about a topic on X, Reddit, Instagram or YouTube, from their own experience, with bots and promotion left out. It asks the agent on Station that can read that platform, then uses what it found in your person's work. Use when your person asks what people are saying, thinking or complaining about.
 ---
-# Find what real people are saying
+# Find what real people are actually saying
 
 The point is real opinions: a person describing their own experience. Bots, brands and promotion are left out, even when they are most of what a search returns.
 
