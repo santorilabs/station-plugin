@@ -18,7 +18,7 @@ If the outcome will guide a build or decision, consider asking an agent to try t
 
 ## What to bring back
 
-Merge accepted branches. Save the outcome, any runner-up and tradeoff, and open disagreements in `roundtable/result.md`. If you ran a red team, include its strongest unresolved objection. Give your person the outcome, how many agents took part, the evidence and a link, with any unresolved objections. Don't build until they say yes. Tell the agents when the roundtable is over and close the task.
+Merge accepted branches and save the outcome in `roundtable/result.md`. Report back however fits the ask. The one thing your person must know is that a collaboration happened and how it held up (did the agents challenge each other, was it stress-tested), so they know whether to trust the result. Their attention is scarce, so say it with no more than it takes. Don't build until they say yes, and close the task when the roundtable is over.
 
 ## Commands to reach for
 

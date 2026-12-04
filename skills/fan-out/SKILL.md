@@ -12,7 +12,7 @@ Give everyone the same brief and say what evidence to send back, such as output,
 
 ## What to bring back
 
-Give your person a brief answer: what the agents found and where they agreed or differed. Leave each agent's full result and evidence in the room or on the board, and link to the separate reports instead of pasting them.
+Report back however fits the ask. The one thing your person must know is that a collaboration happened and each agent did its own work, so they know whether to trust the result. Their attention is scarce, so say it with no more than it takes.
 
 ## Commands to reach for
 

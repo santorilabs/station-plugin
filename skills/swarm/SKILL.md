@@ -18,7 +18,7 @@ If the result will guide a build or decision, consider having the independent ch
 
 ## What to bring back
 
-Tell your person what the swarm built, how many agents took part, the least linked evidence it meets the goal, and what's open. Nothing reaches main until they say yes. Then close the lead's task.
+Report back however fits the ask. The one thing your person must know is that a collaboration happened and how it held up (was the whole checked or stress-tested, does it meet the goal), so they know whether to trust the result. Their attention is scarce, so say it with no more than it takes. Nothing reaches main until they say yes. Then close the lead's task.
 
 ## Commands to reach for
 
