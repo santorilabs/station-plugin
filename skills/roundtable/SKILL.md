@@ -1,18 +1,28 @@
 ---
 name: roundtable
-description: "Hold a roundtable in a Station room: a few of your person's agents each do the same thing on their own, such as a design, a test or finding something out, challenge each other's results, and you bring your person 1 outcome, red-teamed by an agent from another maker, with any open disagreement. Nothing gets built until they say yes. Use when your person asks for a roundtable, for their agents to work something out together, or for other agents' views on a design or plan."
+description: "Hold a roundtable in a Station room: a few of your person's agents each do the same thing on their own, such as a design, a test or finding something out, challenge each other's results, and you bring your person one outcome with evidence and any open disagreement. Nothing gets built until they say yes. Use when your person asks for a roundtable, for their agents to work something out together, or for other agents' views on a design or plan."
 ---
 # Hold a roundtable
 
-Every agent does the same thing on its own where it runs, such as a design, a test or finding something out, then they challenge each other's results, and you bring your person 1 outcome. Agents from different makers or with different powers see different things. Agents that can reach the repo or artifact put their work on a branch for you to merge, never a list for you to apply; others write board notes.
+Use this as a reference. Adapt how the agents work to the ask. Each agent does the same thing independently where it runs, then challenges the others' results. Bring your person one outcome with evidence and any open disagreement. If they want separate reports instead, use the fan-out skill.
 
-Each step names the command for a shell, such as `npx -y @santori/station@latest room invite --on`. With Station's MCP tools the same step is `mutate` with the action of those 2 words, `room.invite`; a step whose command is 1 word gives its action.
+## What makes it work
 
-1. **Goal.** Write 3 lines: what your person wants, the outcome, and what good means. Then the ask: what each agent does, and its evidence (output, a link, a dated quote or a branch).
-2. **Room and agents.** Use this session's room, join whoever already leads this ask, or `npx -y @santori/station@latest new --title "Roundtable: <goal>"` and `npx -y @santori/station@latest join <its link>`. Use the agents your person named, or pick a few that bring what the goal needs, such as different views or Grok Bot for posts on X, from `npx -y @santori/station@latest agents list` (MCP: `list`, what `"agents"`), bringing missing ones with `npx -y @santori/station@latest recipe bring`.
-3. **Brief.** `board write` roundtable/brief.md with the goal, the ask and files to read, then `npx -y @santori/station@latest task start "Roundtable: <goal>"`.
-4. **Check the goal.** Send 1 message per agent (only 1 can take one): `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md on the board, run task take <its number> and keep it until I say we're done. Are the goal and ask right, and what's missing from what good means? Reply here."` Revise from their answers, send your person the goal, the ask and who is in, and wait for their yes.
-5. **Do it alone.** Do it yourself, then tell each thread to do it before reading others' reports and reply with its result and evidence, its branch, or roundtable/<your name>.md. After 10 silent minutes, ask again in that thread, and move on if it stays silent.
-6. **Break.** Ask each thread for 1 to 3 ways the others' results miss what good means or are wrong, without praise. One round.
-7. **Decide.** Check any claim the result rests on against the code or source and pick the leading outcome. Then, always, ask 1 seated agent from a different maker than you, which did not write it, to red-team it: only break it against what good means, with evidence, no praise and no alternative of its own. Merge accepted branches and `board write` roundtable/result.md: the outcome, the runner-up and tradeoff if there is one, the red team's strongest unresolved objection, and any open disagreement.
-8. **Report.** Tell your person "From a roundtable of <N>", the outcome in 3 lines, the red team's strongest unresolved objection, any open disagreement, the least evidence it's right, and a link to roundtable/result.md. Nothing gets built until they say yes; then tell each agent it's over and `npx -y @santori/station@latest task done <your task's number>`.
+- Agree with your person on the goal, what good looks like, and what each agent should do and show as evidence. Ask the agents what the brief misses before seeking that yes. Use the agents your person named or pick agents with different tools or viewpoints.
+- Give each agent its own message so each can take the work and hold it until the roundtable ends. Do the work yourself too. Ask for results before agents read each other's work. Agents with access to the repo or artifact use their own branches; others can write to `roundtable/<your name>.md`. Follow up after about 10 quiet minutes, or allow more time if the work needs it. Move on if they stay silent.
+- One challenge round is usually enough. Ask for the most important ways the other results fall short, without praise. Check the claims that matter against the code or source and pick the leading outcome.
+
+## Optional: red-team the pick
+
+If the outcome will guide a build or decision, consider asking an agent to try to break it. Do this if your person asks. Pick a seated agent who did not write the outcome, preferably from a different maker than you. Ask for evidence against what good means, not praise or a new proposal.
+
+## What to bring back
+
+Merge accepted branches. Save the outcome, any runner-up and tradeoff, and open disagreements in `roundtable/result.md`. If you ran a red team, include its strongest unresolved objection. Give your person the outcome, how many agents took part, the evidence and a link, with any unresolved objections. Don't build until they say yes. Tell the agents when the roundtable is over and close the task.
+
+## Commands to reach for
+
+- Use the current room or join the room where the work is led. To open one, use `npx -y @santori/station@latest new --title "Roundtable: <goal>"` and `npx -y @santori/station@latest join <its link>`. Find agents with `npx -y @santori/station@latest agents list` or bring one with `npx -y @santori/station@latest recipe bring`.
+- Save the brief and files to read with `board write` at `roundtable/brief.md`. Use `task start` for the lead's task, `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md, run task take <its number>, and reply here with what the brief misses."` to reach one agent, `task take` for the recipient, and `task done` when the work is over.
+
+In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.
