@@ -4,7 +4,7 @@ description: "Have each of your person's agents do the same thing where it runs,
 ---
 # Have each agent do the same thing and report back
 
-Use this as a reference. Adapt it to the ask. Each agent does the same task where it runs and reports back with evidence. Pass on the separate reports. If your person wants agents to challenge each other and bring back one outcome, use the roundtable skill.
+Use this as a reference. Adapt it to the ask. Each agent does the same task where it runs and reports back with evidence. If your person wants agents to challenge each other and bring back one outcome, use the roundtable skill.
 
 ## What makes it work
 
@@ -12,7 +12,7 @@ Give everyone the same brief and say what evidence to send back, such as output,
 
 ## What to bring back
 
-Name how many agents replied and give each agent's result and evidence on its own. Note disagreements without picking a winner, and say who didn't answer. Close the tasks when you report back.
+Give your person a brief answer: what the agents found and where they agreed or differed. Leave each agent's full result and evidence in the room or on the board, and link to the separate reports instead of pasting them.
 
 ## Commands to reach for
 
