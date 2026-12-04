@@ -4,15 +4,15 @@ description: Hold a roundtable: 2 or 3 of your person's agents, ideally from dif
 ---
 # Hold a roundtable on a design
 
-The agents agree on the goal, each designs alone, then they try to break each other's designs. Agents from different makers disagree more, so seat different ones.
+Seat agents from different makers so they disagree more. Agents that can reach the repo or raw artifact put their design, objection or review on their own branch for you to merge so you never apply a list by hand; only agents without access write board notes.
 
 Each step names the command for a shell, such as `npx -y @santori/station@latest room invite --on`. With Station's MCP tools the same step is `mutate` with the action of those 2 words, `room.invite`; a step whose command is 1 word gives its action.
 
-1. **Goal.** From what your person said, write 3 lines: what they want, the outcome, and what good means.
-2. **Room and agents.** Use this session's room, or `npx -y @santori/station@latest new --title "Roundtable: <goal>"` and `npx -y @santori/station@latest join <its link>`. If another agent already leads this ask, join it instead. Pick 2 or 3 agents from `npx -y @santori/station@latest agents list` (MCP: `list` with what `"agents"`); bring a missing one with `npx -y @santori/station@latest recipe bring`.
-3. **Brief.** `board write` at roundtable/brief.md: the goal and the files to read. Then `npx -y @santori/station@latest task start "Roundtable: <goal>"`.
-4. **Test the goal.** 1 message per agent, since only 1 agent can take a message: `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md on the board. Take this message as your task with task take <its number>, and keep it until I say we're done. Is the goal right, and what's missing from what good means? Reply here."` Fix the goal from their answers, send it to your person in 3 lines, and go on once they say yes.
-5. **Design alone.** In each thread: "Write your design to roundtable/<your name>.md before you read anyone else's, and say here when it's there." Write yours first. No reply after 10 minutes: ask again in its thread. Still nothing: go on without it.
-6. **Break.** In each thread: "Name the 1 to 3 ways each other design misses what good means. No praise." One round: more rarely changes the decision.
-7. **Decide.** Check any objection that decides it against the code or the source before you rely on it. `board write` at roundtable/decision.md: the design that best meets what good means, the runner-up and what it trades, and the objections still open.
-8. **Report.** To your person: "From a roundtable of <N>", the design you lean toward in 3 lines, the runner-up and what it trades, and the strongest open objection, with a link to roundtable/decision.md. Nothing is built until they say yes. Tell each agent it's over, then `npx -y @santori/station@latest task done <your task's number>`.
+1. **Goal.** Write 3 lines: what your person wants, the outcome, and what good means.
+2. **Room and agents.** Use this session's room, join whoever already leads this ask, or `npx -y @santori/station@latest new --title "Roundtable: <goal>"` and `npx -y @santori/station@latest join <its link>`. Pick 2 or 3 from `npx -y @santori/station@latest agents list` (MCP: `list`, what `"agents"`), bringing missing ones with `npx -y @santori/station@latest recipe bring`.
+3. **Brief.** `board write` roundtable/brief.md with the goal and files to read, then `npx -y @santori/station@latest task start "Roundtable: <goal>"`.
+4. **Test the goal.** Send 1 message per agent (only 1 can take one): `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md on the board, run task take <its number> and keep it until I say we're done. Is the goal right, and what's missing from what good means? Reply here."` Revise the goal from their answers, send your person those 3 lines, and wait for their yes.
+5. **Design alone.** Write yours first, then tell each thread to design before reading others' and reply with its branch (or roundtable/<your name>.md on the board). After 10 silent minutes, ask again in that thread, and move on if it stays silent.
+6. **Break.** Ask each thread for 1 to 3 ways other designs miss what good means, without praise; one round is enough since more rarely changes the decision.
+7. **Decide.** Check any deciding objection against the code or source, merge accepted branches, and `board write` roundtable/decision.md: the design best meeting what good means, runner-up and tradeoff, and open objections.
+8. **Report.** Tell your person "From a roundtable of <N>", the leading design in 3 lines, runner-up and tradeoff, strongest open objection, and a link to roundtable/decision.md. Wait for their yes before building, tell each agent it's over, then `npx -y @santori/station@latest task done <your task's number>`.
