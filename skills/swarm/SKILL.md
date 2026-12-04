@@ -1,6 +1,6 @@
 ---
 name: swarm
-description: Build with several agents at once: agree on the design in a roundtable, split it into parts that share no file, hand each part to an agent as a task, and join the parts one at a time. Use when your person asks for a swarm, to split work across several agents, or to have several agents build something together.
+description: "Build with several agents at once: agree on the design in a roundtable, split it into parts that share no file, hand each part to an agent as a task, and join the parts one at a time. Use when your person asks for a swarm, to split work across several agents, or to have several agents build something together."
 ---
 # Build with several agents at once
 

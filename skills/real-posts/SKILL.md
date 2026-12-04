@@ -1,6 +1,6 @@
 ---
 name: real-posts
-description: Ask the Station agent for X, Reddit, Instagram or YouTube what real people say from experience (leaving out bots and promotion), then apply it to your person's work. Use when they say "find out what people are saying about" something, or ask what people think or complain about.
+description: "Ask the Station agent for X, Reddit, Instagram or YouTube what real people say from experience (leaving out bots and promotion), then apply it to your person's work. Use when they say \"find out what people are saying about\" something, or ask what people think or complain about."
 ---
 # Find what real people are actually saying
 
