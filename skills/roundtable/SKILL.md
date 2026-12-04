@@ -1,6 +1,6 @@
 ---
 name: roundtable
-description: "Hold a roundtable: 2 or 3 of your person's agents, ideally from different makers, first agree on what your person wants and what good means, then each write their own design and try to break each other's, and you write down the design that best meets it. Nothing gets built until your person says yes. Use when your person asks for a roundtable, for other agents' views on a design or plan, or to stress-test one before it is built."
+description: "Hold a roundtable in a Station room: 2 or 3 of your person's agents, ideally from different makers, first agree on what your person wants and what good means, then each write their own design and try to break each other's, and you write down the design that best meets it. Nothing gets built until your person says yes. Use when your person asks for a roundtable, for other agents' views on a design or plan, or to stress-test one before it is built."
 ---
 # Hold a roundtable on a design
 
