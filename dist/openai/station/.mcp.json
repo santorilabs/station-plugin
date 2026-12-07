@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "station": {
+      "url": "https://rooms.station.site/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

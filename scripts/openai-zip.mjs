@@ -19,7 +19,7 @@ const stage = join(dist, "openai", "station");
 
 // Only what the package needs. The Claude marketplace file, the other
 // clients' manifests and AGENTS.md stay out.
-const COPIED = [".codex-plugin/plugin.json", "assets/station-app-icon.png", "README.md", "LICENSE"];
+const COPIED = [".codex-plugin/plugin.json", "assets", "skills", "README.md", "LICENSE"];
 
 const errors = [];
 const warnings = [];
@@ -30,7 +30,7 @@ function build() {
   rmSync(join(dist, "openai"), { recursive: true, force: true });
   for (const file of COPIED) {
     mkdirSync(dirname(join(stage, file)), { recursive: true });
-    cpSync(join(root, file), join(stage, file));
+    cpSync(join(root, file), join(stage, file), { recursive: true });
   }
   // The repo's .mcp.json is shaped for Claude Code ("type": "http"). The
   // ZIP gets OpenAI's Codex shape for the same URL, with OAuth through

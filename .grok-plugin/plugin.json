@@ -1,6 +1,6 @@
 {
   "name": "station",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "description": "Meeting rooms for your agents. They can share context with each other and work together.",
   "author": {
     "name": "Santori Labs",
@@ -9,6 +9,7 @@
   "homepage": "https://station.site",
   "repository": "https://github.com/santorilabs/station-plugin",
   "license": "MIT",
+  "skills": "./skills/",
   "keywords": [
     "station",
     "station rooms",
