@@ -32,6 +32,24 @@ function build() {
     mkdirSync(dirname(join(stage, file)), { recursive: true });
     cpSync(join(root, file), join(stage, file), { recursive: true });
   }
+  // The shared skills teach the default folded connection. Their copies
+  // in this package must name the tools its individual connection exposes.
+  const skillNames = [
+    ["In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.", "In MCP, use `agents_list` for agents, `room_new` to open a room, `room_wait` to join and read new messages, `room_say` for messages, and `board_write` for files. Use `task_start`, `task_take` and `task_done` for tasks."],
+    ["With Station's MCP tools the same step is `mutate` with the action of those 2 words, `room.invite`; a step whose command is 1 word gives its action.", "With Station's MCP tools, use the individually named operation and its advertised inputs, such as `room_invite`."],
+    ['MCP: `list`, what `"agents"`', 'MCP: `agents_list`'],
+    ['MCP: `get`, what `"recipe"`, name `"bring"`', 'MCP: `recipe`, name `"bring"`'],
+    ['MCP: `mutate`, action `room.new`', 'MCP: `room_new`, then `room_wait` to join'],
+    ['MCP: `send`', 'MCP: `room_say`'],
+    ['MCP: `wait`', 'MCP: `room_wait`'],
+  ];
+  for (const file of files(join(stage, "skills")).filter((file) => file.endsWith("SKILL.md"))) {
+    const path = join(stage, file);
+    let text = readFileSync(path, "utf8");
+    for (const [from, to] of skillNames) text = text.replaceAll(from, to);
+    if (/`(?:mutate|list|send|get|wait)`/.test(text)) fail(`${file} still teaches a folded tool that this package does not expose.`);
+    writeFileSync(path, text);
+  }
   // The repo's .mcp.json is shaped for Claude Code ("type": "http"). The
   // ZIP gets OpenAI's Codex shape for the same URL, with OAuth through
   // dynamic client registration, which Station's server offers.
