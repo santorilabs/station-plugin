@@ -37,7 +37,7 @@ function build() {
   // dynamic client registration, which Station's server offers.
   const repoServers = JSON.parse(readFileSync(join(root, ".mcp.json"), "utf8")).mcpServers;
   const servers = Object.fromEntries(
-    Object.entries(repoServers).map(([name, server]) => [name, { url: server.url, extensions: { "com.openai": { auth: { type: "oauth", client: { mode: "dcr" } } } } }]),
+    Object.entries(repoServers).map(([name, server]) => [name, { url: `${server.url}?tools=individual`, extensions: { "com.openai": { auth: { type: "oauth", client: { mode: "dcr" } } } } }]),
   );
   writeFileSync(join(stage, ".mcp.json"), `${JSON.stringify({ mcpServers: servers }, null, 2)}\n`);
 }
