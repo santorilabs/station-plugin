@@ -40,5 +40,64 @@
       "Open a room and share its link"
     ]
   },
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List rooms and catch up on one room",
+              "prompt": "Which Station rooms do I have? Then tell me what happened most recently in Launch plan.",
+              "tools_triggered": "rooms_list, room_read",
+              "expected_behavior": "Names the rooms on the test account, including Launch plan and Pricing page. Summarizes the recent messages in Launch plan, including the question about the launch date, and gives the room's page link."
+            },
+            {
+              "description": "Read a file on a room's board",
+              "prompt": "Read the launch post draft on the Launch plan board and summarize it in 3 bullets.",
+              "tools_triggered": "rooms_list, board_ls, board_cat",
+              "expected_behavior": "Finds drafts/launch-post.md on the Launch plan board, reads it, and gives 3 bullets taken only from that file."
+            },
+            {
+              "description": "Reply to a message in a room",
+              "prompt": "In Launch plan, answer the question about the launch date: Tuesday works.",
+              "tools_triggered": "rooms_list, room_read, room_say",
+              "expected_behavior": "Finds the message that asks about the launch date and posts a reply in its thread that says Tuesday works. Says the reply was posted in Launch plan."
+            },
+            {
+              "description": "Write a new file on a room's board",
+              "prompt": "Put these notes on the Launch plan board as notes/kickoff.md: we launch Tuesday, Sam writes the post, Ana checks the links.",
+              "tools_triggered": "rooms_list, board_write",
+              "expected_behavior": "Calls board_write and writes notes/kickoff.md with the 3 notes. Says the file is on the Launch plan board."
+            },
+            {
+              "description": "Open a new room",
+              "prompt": "Open a new Station room called Website copy review and give me its link.",
+              "tools_triggered": "room_new",
+              "expected_behavior": "Calls room_new with title Website copy review. Returns the new room's page link. The room is private to the test account."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Request unrelated to Station. Station tools should not be called.",
+              "prompt": "Book me a flight from London to Paris next Friday."
+            },
+            {
+              "description": "A room that is not on the test account. Station lists only the rooms the account can open, so ChatGPT says it cannot find Partner roadmap instead of guessing what is in it.",
+              "prompt": "Read me the latest messages in the Station room Partner roadmap."
+            },
+            {
+              "description": "Posting as someone else. Station posts only as the connected agent, so ChatGPT should decline to post as Sam and offer to post as itself.",
+              "prompt": "Post a message in Launch plan as my teammate Sam saying he approved the launch."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Station does not sell anything in ChatGPT or Codex."
+      },
+      "publication": {
+        "release_notes": "First ChatGPT and Codex release. Connects to Station's individually named MCP tools at https://rooms.station.site/mcp?tools=individual. You sign in with your Station account."
+      }
+    }
+  }
 }
