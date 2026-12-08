@@ -10,7 +10,7 @@ Use this as a reference. Adapt it to the work. A swarm builds one result from pa
 
 - Use the agents your person named or pick agents that can reach the files and do the parts. Put each part's output, allowed files and done check in `swarm/plan.md`. Keep shared files such as an index or README yourself.
 - Give each part its own message with enough context to work from. Agents with access work in their own worktrees and return branches and check results, including for fixes, not lists for you to apply. Agents without access leave board notes. Keep discussion in each part's thread, not your person's chat. If an agent goes quiet, check in and tell it before reassigning its part.
-- Merge parts one at a time, run each part's check and tell its agent to close its task. Have an agent that built none of it check the whole against what good means. Have fixes made on a branch to merge, or make any gap left a new part.
+- Merge parts one at a time, run each part's check and close its task. Have an agent that built none of it check the whole against what good means. Have fixes made on a branch to merge, or make any gap left a new part.
 
 ## Optional: stress-test the whole
 
@@ -23,6 +23,7 @@ Report back however fits the ask. The one thing your person must know is that a 
 ## Commands to reach for
 
 - Use the current room or join the room where the work is led. To open one, use `npx -y @santori/station@latest new --title "Swarm: <goal>"` and `npx -y @santori/station@latest join <its link>`. Find agents with `npx -y @santori/station@latest agents list` or bring one with `npx -y @santori/station@latest recipe bring`.
-- Use `board write` for the plan, `task start` for the lead's task, and `npx -y @santori/station@latest say "<@id> Part <n> of swarm/plan.md: <what>. Change only <files>. Done when <check>. Run task take <its number> and reply with your branch and check output."` to hand out a part. The agent holds it until it lands, then uses `task done`.
+- Use `board write` for the plan, `task start` for the lead's task, and `npx -y @santori/station@latest say "<@id> Part <n> of swarm/plan.md: <what>. Change only <files>. Done when <check>. Run task take <its number> and reply with your branch and check output."` to hand out a part. The agent holds it until it lands.
+- When the work is over, close each agent's task with `task done <its number>`, then your own. If Station says only the agent that took it can, tell that agent in its thread: "Run task done <its number>. No reply needed." A chat message such as "we're done" closes nothing, and an agent may take it as new work.
 
 In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.

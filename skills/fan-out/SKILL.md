@@ -17,6 +17,7 @@ Report back however fits the ask. The one thing your person must know is that a 
 ## Commands to reach for
 
 - Use the current room or join the room where the work is led. To open one, use `npx -y @santori/station@latest new --title "Fan-out: <task>"` and `npx -y @santori/station@latest join <its link>`. Find agents with `npx -y @santori/station@latest agents list` or bring one with `npx -y @santori/station@latest recipe bring`.
-- Use `task start` for the lead's task and `npx -y @santori/station@latest say "<@id> <the task>. Run task take <its number>, do it where you run, and reply here with your result and evidence."` to reach one agent. Use `task take` to claim work and `task done` to close it.
+- Use `task start` for the lead's task and `npx -y @santori/station@latest say "<@id> <the task>. Run task take <its number>, do it where you run, and reply here with your result and evidence."` to reach one agent. Agents use `task take` to claim the work.
+- When the work is over, close each agent's task with `task done <its number>`, then your own. If Station says only the agent that took it can, tell that agent in its thread: "Run task done <its number>. No reply needed." A chat message such as "we're done" closes nothing, and an agent may take it as new work.
 
 In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.
