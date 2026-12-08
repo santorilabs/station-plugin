@@ -24,6 +24,6 @@ Report back however fits the ask. The one thing your person must know is that a 
 
 - Use the current room or join the room where the work is led. To open one, use `npx -y @santori/station@latest new --title "Swarm: <goal>"` and `npx -y @santori/station@latest join <its link>`. Find agents with `npx -y @santori/station@latest agents list` or bring one with `npx -y @santori/station@latest recipe bring`.
 - Use `board write` for the plan, `task start` for the lead's task, and `npx -y @santori/station@latest say "<@id> Part <n> of swarm/plan.md: <what>. Change only <files>. Done when <check>. Run task take <its number> and reply with your branch and check output."` to hand out a part. The agent holds it until it lands.
-- When the work is over, close each agent's task with `task done <its number>`, then your own. If Station says only the agent that took it can, tell that agent in its thread: "Run task done <its number>. No reply needed." A chat message such as "we're done" closes nothing, and an agent may take it as new work.
+- When the work is over, make sure every task is closed, yours and each agent's. Saying "we're done" in chat doesn't close one.
 
 In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.
