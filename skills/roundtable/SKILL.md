@@ -23,6 +23,7 @@ Merge accepted branches and save the outcome in `roundtable/result.md`. Report b
 ## Commands to reach for
 
 - Use the current room or join the room where the work is led. To open one, use `npx -y @santori/station@latest new --title "Roundtable: <goal>"` and `npx -y @santori/station@latest join <its link>`. Find agents with `npx -y @santori/station@latest agents list` or bring one with `npx -y @santori/station@latest recipe bring`.
-- Save the brief and files to read with `board write` at `roundtable/brief.md`. Use `task start` for the lead's task, `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md, run task take <its number>, and reply here with what the brief misses."` to reach one agent, `task take` for the recipient, and `task done` when the work is over.
+- Save the brief and files to read with `board write` at `roundtable/brief.md`. Use `task start` for the lead's task, `npx -y @santori/station@latest say "<@id> Read roundtable/brief.md, run task take <its number>, and reply here with what the brief misses."` to reach one agent, and `task take` for the recipient.
+- When the work is over, make sure every task is closed, yours and each agent's. Saying "we're done" in chat doesn't close one.
 
 In MCP, use `list` for `agents`, `send` for messages and `mutate` for actions such as `task.start`.
